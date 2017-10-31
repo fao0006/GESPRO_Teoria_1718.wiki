@@ -1,6 +1,6 @@
 Relaciona los principales contrastes del desarrollo tradicional frente al desarrollo ágil:
-1.Especialización		[ ] Visión del producto
-2.Fases				[ ] Adaptación a los cambios
+1.Especialización               [ ] Visión del producto
+2.Fases                         [ ] Adaptación a los cambios
 3.Requisitos detallados		[ ] Solapamiento
 4.Seguimiento del plan		[ ] Equipo multidisciplinar
 
