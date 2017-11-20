@@ -1,11 +1,11 @@
 **Autores:** Jorge Navarro, Alisson Romero, Fernando Antón y Marcos Pena  
   
 Pregunta1: ¿Cuáles son los elementos centrales del ciclo ágil SCRUM? Selecciones las correctas:  
-- Pila de producto  
+ - Pila de producto  
 - Estimación  
-- Burn-down  
+- Burn-down    
 - Pila del Sprint
-- Incremento  
+- Incremento    
 Respuesta: Pila del producto, pila del sprint e incremento, como se indica en la introducción en la página 73  
   
 Pregunta2: Verdadero o falso:  
@@ -26,3 +26,4 @@ b) Burn-down, número de sprint y módulo del sistema.
 c) Observaciones, hoja de cálculo y pizarra física.  
 d) Herramienta colaborativa, pila de producto, hoja de cálculo y número de sprint.  
 Respuesta: la a) que aparece en el apartado de pila del sprint, subapartado formato y soporte explicado en la página 75
+
