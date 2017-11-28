@@ -5,7 +5,7 @@ Las fases del ciclo de desarrollo ágil pertenecen al marco teórico
    
 Fases del Ciclo de Desarrollo Ágil | Reuniones Scrum | Elementos de Entrada a la Reunión | Elementos de Salida de la Reunión 
 -----------------------------------|-----------------|-----------------------------------|---------------------------------- 
-Concepto | Especificación de las tareas | Definición de sprints | Reuniones del sprint
+Concepto | Especificación de las tareas con el propietario del producto | Definición de sprints | Reuniones del sprint
 Especulación | Planificación del sprint | La pila de producto, el producto desarrollado y circunstancias de las condiciones de negocio del cliente y del escenario. |  Pila del sprint, duración del sprint y fecha de revisión y objetivo de sprint
 Exploración | Seguimiento del sprint | Pila del Sprint, gráfico burn-down actualizado e información de las tareas que realiza cada componente | Pila del sprint y el gráfico del avance actualizado  
 Revisión | Revisión del sprint | Incremento terminado | Feedback con el cliente del producto, feedback con scrum manager y reunión para el siguiente sprint  
