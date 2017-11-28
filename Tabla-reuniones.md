@@ -17,3 +17,5 @@ El concepto y el cierre no estamos seguros de como funcionaría.
 Muy buena aplicación de la guía de Markdown que recibisteis de @JoseluCross. Aunque ahora podríamos deciros que esta tabla es una floritura innecesaria y excesiva para completar la tarea que se pide.  
 
 Pero no lo vamos a hacer, porque el trabajo es bastante bueno, enhorabuena. Lo único que quitaría es la última línea, porque no hace falta señalar que no estáis seguros de algo.
+
+Respecto a los conceptos, coincidimos en la mayoría de ellos, así que asumimos que están bien documentados.
