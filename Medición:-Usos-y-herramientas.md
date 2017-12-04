@@ -1,4 +1,6 @@
-Autores: Alisson Carolina Romero Chila, Marcos Pena Calvar, Jorge Navarro González, Fernando Antón Ortega
+Autores: Alisson Carolina Romero Chila, Marcos Pena Calvar, Jorge Navarro González, Fernando Antón Ortega  
+  
+  
 Nuestro gráfico burn-down generalmente no se corresponde con la programación ideal ya que todos acaban de golpe, sin descender de forma progresiva.
 
 ![Burndown Report Peor](https://github.com/fao0006/GESPRO_Teoria_1718/blob/master/2017-12-04%2012.03.51.jpg?raw=true)
